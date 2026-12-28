@@ -1,0 +1,8 @@
+app:
+  verification:
+    expose-dev-otp: false
+
+logging:
+  level:
+    com.inai.matrimony: INFO
+    org.springframework.security: WARN

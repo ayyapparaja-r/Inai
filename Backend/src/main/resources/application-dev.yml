@@ -1,0 +1,7 @@
+app:
+  verification:
+    expose-dev-otp: ${APP_VERIFICATION_EXPOSE_DEV_OTP:true}
+
+logging:
+  level:
+    com.inai.matrimony: INFO

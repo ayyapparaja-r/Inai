@@ -1,0 +1,36 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.p12
+application-local.yml
+application-local.properties
+
+# Java / Gradle
+Backend/.gradle/
+Backend/build/
+Backend/bin/
+Backend/out/
+deploy/*.jar
+*.apk
+*.aab
+!Backend/gradle/wrapper/gradle-wrapper.jar
+*.class
+*.log
+
+# Flutter / Dart
+Frontend/**/.dart_tool/
+Frontend/**/build/
+Frontend/**/.flutter-plugins
+Frontend/**/.flutter-plugins-dependencies
+Frontend/**/pubspec.lock
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
